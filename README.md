@@ -80,6 +80,11 @@ Execute a aplicação:
 
     streamlit run app.py
 
+## Documentação
+
+- [Documentação técnica](docs/DOCUMENTACAO_TECNICA.md)
+- [Checklist de correções e melhorias](docs/CHECKLIST_MELHORIAS.md)
+
 ## 📌 Status
 
 🚧 Projeto em desenvolvimento.
